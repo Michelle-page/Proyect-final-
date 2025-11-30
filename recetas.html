@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sabor Divino – Recetas</title>
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Estilos generales -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Estilos específicos de recetas -->
+  <link rel="stylesheet" href="styles-recetas.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img
+          src="Img/restaurant-cutlery-circular-symbol-of-a-spoon-and-a-fork-in-a-circle.png"
+          width="32"
+          height="32"
+          alt="logo"
+        />
+        <span class="navbar-brand-title">Sabor Divino</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div
+        class="collapse navbar-collapse justify-content-end"
+        id="navbarNav"
+      >
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="recetas.html">Recetas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="mt-4">
+    <div class="container">
+
+      <!-- Encabezado -->
+      <section class="page-header">
+        <h1 class="section-title mb-2">Todas las recetas</h1>
+        <p class="mb-0 text-muted">
+          Explora ideas para <strong>Desayuno</strong>, <strong>Almuerzo</strong>,
+          <strong>Cena</strong> y <strong>Bebidas</strong>.
+        </p>
+      </section>
+
+      <!-- Filtros -->
+      <section class="filter-bar">
+        <span>Filtrar por tipo:</span>
+        <button type="button" class="btn btn-sm btn-outline-dark filter-btn active" data-filter="todos">Todas</button>
+        <button type="button" class="btn btn-sm btn-outline-dark filter-btn" data-filter="desayuno">Desayuno</button>
+        <button type="button" class="btn btn-sm btn-outline-dark filter-btn" data-filter="almuerzo">Almuerzo</button>
+        <button type="button" class="btn btn-sm btn-outline-dark filter-btn" data-filter="cena">Cena</button>
+        <button type="button" class="btn btn-sm btn-outline-dark filter-btn" data-filter="bebidas">Bebidas</button>
+      </section>
+
+      <!-- GRID DE RECETAS -->
+      <section>
+        <div class="row g-4">
+
+          <!-- ---------- DESAYUNO ---------- -->
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="desayuno">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/doug-bagg-7GO11y7bznw-unsplash.jpg" class="card-img-top" alt="Tostadas con aguacate">
+              <div class="card-body">
+                <span class="recipe-category-badge">Desayuno</span>
+                <h5 class="card-title">Tostadas con aguacate</h5>
+                <p class="small">Pan tostado con aguacate, tomate y limón.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="tostadas-aguacate">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="tostadas-aguacate">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="desayuno">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/jana-ohajdova-olT3UCmOtcE-unsplash.jpg" class="card-img-top" alt="Parfait de yogurt">
+              <div class="card-body">
+                <span class="recipe-category-badge">Desayuno</span>
+                <h5 class="card-title">Parfait de yogurt</h5>
+                <p class="small">Capas de yogurt, frutas y granola crujiente.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="parfait-yogurt">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="parfait-yogurt">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ---------- ALMUERZO ---------- -->
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="almuerzo">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/tricia-timney-na_epmb_gYw-unsplash.jpg" class="card-img-top" alt="Bowl de pollo">
+              <div class="card-body">
+                <span class="recipe-category-badge">Almuerzo</span>
+                <h5 class="card-title">Bowl de pollo</h5>
+                <p class="small">Pollo, arroz y vegetales con salsa ligera.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="bowl-pollo">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="bowl-pollo">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="almuerzo">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/bakd-raw-by-karolin-baitinger-4MX7xLAiWBc-unsplash.jpg" class="card-img-top" alt="Pasta con verduras">
+              <div class="card-body">
+                <span class="recipe-category-badge">Almuerzo</span>
+                <h5 class="card-title">Pasta con verduras</h5>
+                <p class="small">Pasta corta con verduras salteadas.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="pasta-verduras">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="pasta-verduras">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ---------- CENA ---------- -->
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="cena">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/francelia-urena-S6kllJjZRl8-unsplash.jpg" class="card-img-top" alt="Sopa de tomate">
+              <div class="card-body">
+                <span class="recipe-category-badge">Cena</span>
+                <h5 class="card-title">Sopa cremosa</h5>
+                <p class="small">Sopa suave de tomate con crema.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="sopa-tomate">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="sopa-tomate">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="cena">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/ryan-concepcion-50KffXbjIOg-unsplash.jpg" class="card-img-top" alt="Wrap de pavo">
+              <div class="card-body">
+                <span class="recipe-category-badge">Cena</span>
+                <h5 class="card-title">Wrap ligero</h5>
+                <p class="small">Tortilla con pavo, lechuga y salsa.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="wrap-pavo">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="wrap-pavo">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ---------- BEBIDAS ---------- -->
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="bebidas">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/paulina-chmolowska-qlWfxFXl15I-unsplash.jpg" class="card-img-top" alt="Smoothie verde">
+              <div class="card-body">
+                <span class="recipe-category-badge">Bebidas</span>
+                <h5 class="card-title">Smoothie verde</h5>
+                <p class="small">Espinaca, plátano y manzana.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="smoothie-verde">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="smoothie-verde">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6 recipe-card-wrapper" data-category="bebidas">
+            <div class="card recipe-grid-card h-100">
+              <img src="img/jayne-harris-e2gEtDoeupo-unsplash.jpg" class="card-img-top" alt="Limonada frutal">
+              <div class="card-body">
+                <span class="recipe-category-badge">Bebidas</span>
+                <h5 class="card-title">Limonada frutal</h5>
+                <p class="small">Limonada casera con frutos rojos.</p>
+                <div class="recipe-actions">
+                  <div>
+                    <div class="rating-label">Tu calificación:</div>
+                    <div class="rating-stars" data-recipe-id="limonada-frutal">
+                      <button data-star="1">&#9733;</button>
+                      <button data-star="2">&#9733;</button>
+                      <button data-star="3">&#9733;</button>
+                      <button data-star="4">&#9733;</button>
+                      <button data-star="5">&#9733;</button>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-secondary btn-sm btn-ver-receta" data-recipe-id="limonada-frutal">Ver receta</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- row -->
+      </section>
+    </div>
+  </main>
+
+  <!-- MODAL RECETA CON DIFICULTAD (IGUAL QUE EN INDEX) -->
+  <div class="modal fade" id="recipeModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="recipeModalLabel">Receta</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <p class="small text-muted mb-2">
+            Elige cómo quieres que te expliquemos esta receta:
+          </p>
+
+          <div class="btn-group mb-3" role="group">
+            <button type="button" class="btn btn-outline-success btn-sm btn-detalle" data-detalle="facil">
+              Fácil
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm btn-detalle active" data-detalle="intermedio">
+              Intermedio
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm btn-detalle" data-detalle="detallado">
+              Detallado
+            </button>
+          </div>
+
+          <div id="recipeModalBody" class="recipe-modal-text"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS de la página -->
+  <script>
+    /* ----------------------------- DATA CON DIFICULTADES ----------------------------- */
+    const RECETAS = {
+      "tostadas-aguacate": {
+        titulo: "Tostadas con aguacate",
+        tipo: "Desayuno",
+        dificultades: {
+          facil: {
+            ingredientes: ["Pan tostado", "Aguacate", "Sal y limón"],
+            pasos: [
+              "Tuesta el pan.",
+              "Aplasta el aguacate con sal y limón.",
+              "Unta sobre el pan y sirve."
+            ]
+          },
+          intermedio: {
+            ingredientes: [
+              "Pan integral",
+              "1/2 aguacate",
+              "Tomate en rodajas",
+              "Limón, sal y pimienta"
+            ],
+            pasos: [
+              "Tuesta el pan hasta que esté dorado.",
+              "Aplasta el aguacate con limón, sal y pimienta.",
+              "Unta sobre el pan y añade rodajas de tomate."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "2 rebanadas de pan integral",
+              "1/2 aguacate maduro",
+              "Tomate en rodajas finas",
+              "Limón, sal, pimienta y aceite de oliva"
+            ],
+            pasos: [
+              "Tuesta las rebanadas de pan integral.",
+              "En un bowl, aplasta el aguacate con unas gotas de limón, sal y pimienta.",
+              "Unta la mezcla sobre el pan caliente.",
+              "Coloca las rodajas de tomate encima y termina con un hilo de aceite de oliva."
+            ]
+          }
+        }
+      },
+
+      "parfait-yogurt": {
+        titulo: "Parfait de yogurt",
+        tipo: "Desayuno",
+        dificultades: {
+          facil: {
+            ingredientes: ["Yogurt", "Granola", "Fruta picada"],
+            pasos: [
+              "Coloca una capa de yogurt en un vaso.",
+              "Añade fruta y granola.",
+              "Repite hasta llenar el vaso."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Yogurt natural", "Granola", "Fresas", "Miel"],
+            pasos: [
+              "En un vaso, coloca una capa de yogurt.",
+              "Agrega fresas en trozos y granola.",
+              "Repite las capas y termina con un hilo de miel."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "1 taza de yogurt griego",
+              "1/2 taza de granola",
+              "Fresas y arándanos",
+              "Miel o sirope"
+            ],
+            pasos: [
+              "Lava y corta las frutas en trozos pequeños.",
+              "En un vaso transparente, coloca una capa de yogurt.",
+              "Añade una capa de granola y otra de frutas.",
+              "Repite las capas hasta llenar el vaso.",
+              "Termina con frutas y un poco de miel por encima."
+            ]
+          }
+        }
+      },
+
+      "bowl-pollo": {
+        titulo: "Bowl de pollo",
+        tipo: "Almuerzo",
+        dificultades: {
+          facil: {
+            ingredientes: ["Arroz cocido", "Pollo desmenuzado", "Verduras"],
+            pasos: [
+              "Coloca arroz en un bowl.",
+              "Añade pollo y verduras encima.",
+              "Sirve con la salsa que prefieras."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Arroz", "Pechuga de pollo", "Zanahoria", "Brócoli", "Salsa ligera"],
+            pasos: [
+              "Cocina el arroz y resérvalo.",
+              "Saltea zanahoria y brócoli.",
+              "Cocina el pollo a la plancha y córtalo en tiras.",
+              "Arma el bowl con arroz, pollo y verduras.",
+              "Añade salsa ligera al gusto."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "1 taza de arroz cocido",
+              "1 pechuga de pollo",
+              "Zanahoria, brócoli y pimiento",
+              "Salsa de soja ligera",
+              "Aceite de oliva, sal y pimienta"
+            ],
+            pasos: [
+              "Cocina el arroz según las instrucciones del paquete.",
+              "Corta las verduras en trozos y saltéalas con aceite de oliva.",
+              "Cocina la pechuga de pollo a la plancha con sal y pimienta, luego córtala en tiras.",
+              "Sirve el arroz en un bowl, añade las verduras y el pollo.",
+              "Termina con un poco de salsa de soja ligera por encima."
+            ]
+          }
+        }
+      },
+
+      "pasta-verduras": {
+        titulo: "Pasta con verduras",
+        tipo: "Almuerzo",
+        dificultades: {
+          facil: {
+            ingredientes: ["Pasta", "Verduras mixtas", "Aceite de oliva"],
+            pasos: [
+              "Cocina la pasta.",
+              "Saltea las verduras.",
+              "Mezcla todo y sirve."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Pasta corta", "Calabacín", "Pimiento", "Ajo", "Aceite de oliva"],
+            pasos: [
+              "Cocina la pasta en agua con sal.",
+              "Saltea ajo y verduras en aceite de oliva.",
+              "Mezcla la pasta con las verduras.",
+              "Ajusta sal y pimienta al gusto."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "250 g de pasta corta",
+              "Calabacín, zanahoria y pimiento rojo",
+              "2 dientes de ajo",
+              "Aceite de oliva, sal y pimienta",
+              "Queso rallado (opcional)"
+            ],
+            pasos: [
+              "Cocina la pasta en abundante agua con sal hasta que esté al dente.",
+              "Corta las verduras en tiras finas.",
+              "En una sartén, sofríe el ajo picado y añade las verduras.",
+              "Cuando estén tiernas, agrega la pasta y mezcla bien.",
+              "Sirve caliente y añade queso rallado si lo deseas."
+            ]
+          }
+        }
+      },
+
+      "sopa-tomate": {
+        titulo: "Sopa cremosa",
+        tipo: "Cena",
+        dificultades: {
+          facil: {
+            ingredientes: ["Tomate triturado", "Crema", "Caldo"],
+            pasos: [
+              "Calienta el tomate con el caldo.",
+              "Añade crema.",
+              "Mezcla y sirve caliente."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Tomates", "Cebolla", "Ajo", "Caldo de verduras", "Crema"],
+            pasos: [
+              "Sofríe cebolla y ajo.",
+              "Añade tomates picados y cocina.",
+              "Agrega caldo y cocina 15 minutos.",
+              "Licúa todo y añade crema."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "6 tomates maduros",
+              "1 cebolla",
+              "2 dientes de ajo",
+              "500 ml de caldo de verduras",
+              "100 ml de crema de leche",
+              "Aceite, sal, pimienta y hierbas"
+            ],
+            pasos: [
+              "Pica cebolla y ajo, sofríelos en una olla con aceite.",
+              "Añade los tomates picados y cocina unos minutos.",
+              "Agrega el caldo y cocina 15–20 minutos.",
+              "Licúa todo hasta obtener una crema.",
+              "Devuelve a la olla, añade crema y ajusta de sal y pimienta."
+            ]
+          }
+        }
+      },
+
+      "wrap-pavo": {
+        titulo: "Wrap ligero",
+        tipo: "Cena",
+        dificultades: {
+          facil: {
+            ingredientes: ["Tortilla", "Pavo", "Lechuga"],
+            pasos: [
+              "Calienta la tortilla.",
+              "Coloca pavo y lechuga.",
+              "Enrolla y corta."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Tortilla de trigo", "Pavo en lonchas", "Lechuga", "Tomate"],
+            pasos: [
+              "Calienta la tortilla.",
+              "Unta un poco de salsa.",
+              "Coloca pavo, lechuga y tomate.",
+              "Enrolla el wrap y sirve."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "Tortillas grandes",
+              "Pavo en lonchas o desmenuzado",
+              "Lechuga, tomate y cebolla",
+              "Salsa de yogur",
+              "Sal y pimienta"
+            ],
+            pasos: [
+              "Calienta ligeramente las tortillas.",
+              "Mezcla lechuga, tomate y cebolla en tiras.",
+              "Unta la tortilla con salsa de yogur.",
+              "Coloca el pavo y las verduras en el centro.",
+              "Enrolla firme, corta por la mitad y sirve."
+            ]
+          }
+        }
+      },
+
+      "smoothie-verde": {
+        titulo: "Smoothie verde",
+        tipo: "Bebida",
+        dificultades: {
+          facil: {
+            ingredientes: ["Espinaca", "Plátano", "Agua"],
+            pasos: ["Licúa todo y sirve frío."]
+          },
+          intermedio: {
+            ingredientes: ["Espinaca", "Plátano", "Manzana", "Agua o leche vegetal"],
+            pasos: [
+              "Coloca todos los ingredientes en la licuadora.",
+              "Añade agua hasta cubrir parcialmente.",
+              "Licúa hasta que quede homogéneo."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "1 puñado de espinaca",
+              "1 plátano",
+              "1/2 manzana",
+              "Agua o leche vegetal",
+              "Hielo"
+            ],
+            pasos: [
+              "Lava bien la espinaca y corta la manzana en trozos.",
+              "Coloca espinaca, plátano, manzana y líquido en la licuadora.",
+              "Añade hielo si quieres que quede más frío.",
+              "Licúa hasta obtener una textura suave y sirve de inmediato."
+            ]
+          }
+        }
+      },
+
+      "limonada-frutal": {
+        titulo: "Limonada frutal",
+        tipo: "Bebida",
+        dificultades: {
+          facil: {
+            ingredientes: ["Limón", "Agua", "Azúcar"],
+            pasos: [
+              "Mezcla el jugo de limón con agua y azúcar.",
+              "Sirve con hielo."
+            ]
+          },
+          intermedio: {
+            ingredientes: ["Limón", "Agua fría", "Frutas rojas", "Azúcar"],
+            pasos: [
+              "Prepara una limonada clásica.",
+              "Añade frutas rojas ligeramente trituradas.",
+              "Sirve con hielo en un vaso alto."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "Jugo de 3 limones",
+              "1 litro de agua fría",
+              "Frambuesas o fresas",
+              "Azúcar o miel",
+              "Hielo"
+            ],
+            pasos: [
+              "Mezcla el jugo de limón con agua y endulza al gusto.",
+              "Añade las frutas rojas y machácalas un poco.",
+              "Deja reposar unos minutos para que suelten sabor.",
+              "Sirve la limonada con hielo y algunas frutas enteras."
+            ]
+          }
+        }
+      }
+    };
+
+    /* ----------------------------- MODAL CON DIFICULTAD ----------------------------- */
+    const recipeModalEl = document.getElementById("recipeModal");
+    const recipeModal = new bootstrap.Modal(recipeModalEl);
+    const recipeModalBody = document.getElementById("recipeModalBody");
+    const recipeModalLabel = document.getElementById("recipeModalLabel");
+    const detalleButtons = document.querySelectorAll(".btn-detalle");
+
+    let recetaActual = null;
+    let detalleActual = "intermedio";
+
+    function actualizarTextoReceta() {
+      if (!recetaActual) return;
+      const data = recetaActual.dificultades[detalleActual];
+
+      const ingHTML = data.ingredientes.map(i => `<li>${i}</li>`).join("");
+      const pasosHTML = data.pasos.map(p => `<li>${p}</li>`).join("");
+
+      recipeModalBody.innerHTML = `
+        <p class="text-muted mb-2">${recetaActual.tipo}</p>
+        <h6>Ingredientes</h6>
+        <ul>${ingHTML}</ul>
+        <h6>Pasos</h6>
+        <ol>${pasosHTML}</ol>
+      `;
+    }
+
+    document.querySelectorAll(".btn-ver-receta").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.recipeId;
+        recetaActual = RECETAS[id];
+        detalleActual = "intermedio";
+
+        recipeModalLabel.textContent = recetaActual.titulo;
+
+        // Estado inicial de los botones
+        detalleButtons.forEach(b =>
+          b.classList.toggle("active", b.dataset.detalle === detalleActual)
+        );
+
+        actualizarTextoReceta();
+        recipeModal.show();
+      });
+    });
+
+    detalleButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        detalleActual = btn.dataset.detalle;
+        detalleButtons.forEach(b =>
+          b.classList.toggle("active", b === btn)
+        );
+        actualizarTextoReceta();
+      });
+    });
+
+    /* ----------------------------- FILTRO ----------------------------- */
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".recipe-card-wrapper");
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const filtro = btn.dataset.filter;
+
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        cards.forEach(card => {
+          const categoria = card.dataset.category;
+          if (filtro === "todos" || filtro === categoria) {
+            card.classList.remove("d-none");
+          } else {
+            card.classList.add("d-none");
+          }
+        });
+      });
+    });
+
+    /* ----------------------------- CALIFICACIÓN ----------------------------- */
+    const ratingsKey = "saborDivinoRatings";
+    const savedRatings = JSON.parse(localStorage.getItem(ratingsKey) || "{}");
+
+    function paintStars(container, value) {
+      container.querySelectorAll("button").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.star) <= value);
+      });
+    }
+
+    document.querySelectorAll(".rating-stars").forEach(starBox => {
+      const id = starBox.dataset.recipeId;
+      const saved = savedRatings[id] || 0;
+      paintStars(starBox, saved);
+
+      starBox.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const value = Number(btn.dataset.star);
+          savedRatings[id] = value;
+          localStorage.setItem(ratingsKey, JSON.stringify(savedRatings));
+          paintStars(starBox, value);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

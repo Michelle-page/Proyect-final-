@@ -1,0 +1,171 @@
+/* --------------------------------------------------
+   ESTILOS PARA LA PÁGINA DE RECETAS
+   Sabor Divino — styles-recetas.css
+-------------------------------------------------- */
+
+:root {
+  --color-titulos: #233213;
+  --color-fondo: #f3f4df;
+  --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  --card-radius: 16px;
+  --color-badge: #e7ebc7;
+  --color-rating-off: #d0c4b3;
+  --color-rating-on: #f3aa2f;
+}
+
+/* ---------------- TITULO DE LA PÁGINA ---------------- */
+
+.page-header {
+  padding: 2.5rem 0 1.5rem;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  font-family: "Abhaya Libre", serif;
+  color: var(--color-titulos);
+}
+
+/* ---------------- BARRA DE FILTROS ---------------- */
+
+.filter-bar {
+  background-color: #f5f3e3;
+  border-radius: 18px;
+  padding: 0.8rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.filter-bar span {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #233213;
+}
+
+.filter-btn {
+  border-radius: 999px;
+  padding: 0.35rem 1rem;
+  font-size: 0.85rem;
+  transition: 0.2s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--color-titulos);
+  color: #fff;
+}
+
+/* ---------------- TARJETAS DE RECETAS ---------------- */
+
+.recipe-grid-card {
+  border-radius: 18px;
+  border: none;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  background: #fff;
+}
+
+.recipe-grid-card img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.recipe-category-badge {
+  display: inline-block;
+  background-color: var(--color-badge);
+  color: var(--color-titulos);
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.recipe-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.8rem;
+}
+
+/* ---------------- CALIFICACIÓN (ESTRELLAS) ---------------- */
+
+.rating-label {
+  font-size: 0.82rem;
+  color: #555;
+  margin-bottom: 2px;
+}
+
+.rating-stars {
+  display: inline-flex;
+  gap: 3px;
+  cursor: pointer;
+}
+
+.rating-stars button {
+  border: none;
+  background: none;
+  font-size: 1.05rem;
+  color: var(--color-rating-off);
+  transition: 0.15s ease;
+}
+
+.rating-stars button.active {
+  color: var(--color-rating-on);
+}
+
+.rating-stars button:hover {
+  transform: scale(1.1);
+}
+
+/* ---------------- MODAL DE RECETAS ---------------- */
+
+.recipe-modal-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.recipe-modal-text h6 {
+  font-family: "Abhaya Libre", serif;
+  color: var(--color-titulos);
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.recipe-modal-text ul,
+.recipe-modal-text ol {
+  padding-left: 1.25rem;
+}
+
+/* ---------------- BOTONES DE DIFICULTAD ---------------- */
+
+.btn-detalle {
+  border-radius: 999px;
+  padding: 0.3rem 1rem !important;
+}
+
+.btn-detalle.active {
+  background-color: var(--color-titulos) !important;
+  color: #fff !important;
+  border-color: var(--color-titulos) !important;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 767px) {
+  .page-header {
+    padding-top: 1.7rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.7rem;
+  }
+
+  .recipe-grid-card img {
+    height: 160px;
+  }
+}
+

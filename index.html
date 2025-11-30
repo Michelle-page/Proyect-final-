@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sabor Divino</title>
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img
+          src="Img/restaurant-cutlery-circular-symbol-of-a-spoon-and-a-fork-in-a-circle.png"
+          width="32"
+          height="32"
+          alt="logo"
+        />
+        <span class="navbar-brand-title">Sabor Divino</span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div
+        class="collapse navbar-collapse justify-content-end"
+        id="navbarNav"
+      >
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="recetas.html">Recetas</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero text-center">
+    <div class="container">
+      <div class="hero-logo-wrapper mx-auto">
+        <img
+          src="Img/Captura de pantalla 2025-11-17 165358 1.png"
+          alt="Logo Hero"
+        />
+      </div>
+    </div>
+  </header>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title mb-3">¿Cómo funciona?</h2>
+
+      <div class="row g-3 g-md-4">
+        <div class="col-md-4">
+          <div class="info-card">
+            <h3>Explora</h3>
+            <p>Busca por categorías y usa el buscador inteligente.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <h3>Califica</h3>
+            <p>Asigna estrellas que se guardan automáticamente.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <h3>Favoritos</h3>
+            <p>Guarda tus recetas favoritas y consúltalas siempre.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="mt-3">
+    <div class="container">
+      <hr class="divider" />
+
+      <!-- LO MÁS NUEVO (CARRUSEL) -->
+      <h2 class="section-title text-center mb-4">
+        Lo más nuevo para tu paladar
+      </h2>
+
+      <div class="featured-banner mb-5">
+        <div class="new-carousel" id="new-carousel">
+          <button
+            class="carousel-arrow prev"
+            type="button"
+            aria-label="Receta anterior"
+          >
+            &#10094;
+          </button>
+
+          <div class="carousel-track">
+            <img
+              src="img/alexander-mils-SNLfVYmL8os-unsplash.jpg"
+              class="carousel-slide active"
+              alt="Nueva receta 1"
+            />
+            <img
+              src="Img/pexels-photo-376464.jpeg"
+              class="carousel-slide"
+              alt="Nueva receta 2"
+            />
+            <img
+              src="img/pexels-photo-1437267.jpeg"
+              class="carousel-slide"
+              alt="Nueva receta 3"
+            />
+          </div>
+
+          <button
+            class="carousel-arrow next"
+            type="button"
+            aria-label="Siguiente receta"
+          >
+            &#10095;
+          </button>
+        </div>
+      </div>
+
+      <div class="new-carousel-indicators mt-2 mb-5">
+        <button type="button" class="dot active" data-index="0"></button>
+        <button type="button" class="dot" data-index="1"></button>
+        <button type="button" class="dot" data-index="2"></button>
+      </div>
+
+      <hr class="divider" />
+
+      <!-- RECETAS DESTACADAS -->
+      <h2 id="recetas" class="section-title text-center mb-4">
+        Recetas destacadas
+      </h2>
+
+      <div class="row g-4 mb-5">
+        <!-- Tarjeta 1 -->
+        <div class="col-md-4">
+          <div class="card recipe-card h-100">
+            <img
+              src="img/pexels-photo-1437267.jpeg"
+              class="card-img-top"
+              alt="Lasaña"
+            />
+            <div class="card-body">
+              <h5 class="recipe-card-title">Lasaña de carne</h5>
+              <p class="recipe-rating">
+                <span>★★★★★</span> (128 votos)
+              </p>
+              <button
+                class="btn btn-outline-secondary btn-sm btn-ver-receta"
+                data-recipe-id="lasagna"
+              >
+                Ver receta
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="col-md-4">
+          <div class="card recipe-card h-100">
+            <img
+              src="img/pexels-photo-376464.jpeg"
+              class="card-img-top"
+              alt="Panqueques"
+            />
+            <div class="card-body">
+              <h5 class="recipe-card-title">Panqueques con miel</h5>
+              <p class="recipe-rating">
+                <span>★★★★★</span> (96 votos)
+              </p>
+              <button
+                class="btn btn-outline-secondary btn-sm btn-ver-receta"
+                data-recipe-id="panqueques"
+              >
+                Ver receta
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="col-md-4">
+          <div class="card recipe-card h-100">
+            <img
+              src="img/alexander-mils-SNLfVYmL8os-unsplash.jpg"
+              class="card-img-top"
+              alt="Wrap"
+            />
+            <div class="card-body">
+              <h5 class="recipe-card-title">Wrap de pollo</h5>
+              <p class="recipe-rating">
+                <span>★★★★★</span> (80 votos)
+              </p>
+              <button
+                class="btn btn-outline-secondary btn-sm btn-ver-receta"
+                data-recipe-id="wrap"
+              >
+                Ver receta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TESTIMONIOS -->
+      <h2 class="section-title text-center mb-4">
+        Personas que probaron las recetas
+      </h2>
+
+      <div class="row g-3 g-md-4 mb-5">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="Img/woman.png" width="32" />
+              <div>
+                <div class="testimonial-name">Mamá</div>
+                <div class="testimonial-role">Catadora oficial</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “Las tostadas con aguacate y huevo son perfectas.”
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="Img/man.png" width="32" />
+              <div>
+                <div class="testimonial-name">Compañero</div>
+                <div class="testimonial-role">Fan de los bowls</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “Sabe como comida de restaurante.”
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img src="Img/woman.png" width="32" />
+              <div>
+                <div class="testimonial-name">Amiga</div>
+                <div class="testimonial-role">Team postres</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              “Los vasitos de yogurt con fruta son perfectos.”
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- OPINIONES -->
+      <h2 class="section-title mb-3">Tu opinión general</h2>
+      <div class="opinion-box">
+        <form id="opinion-form" class="mb-3">
+          <textarea
+            id="opinion-text"
+            class="form-control mb-3"
+            rows="3"
+            placeholder="Escribe tu opinión..."
+            required
+          ></textarea>
+          <input
+            id="opinion-grade"
+            class="form-control mb-3"
+            type="number"
+            min="1"
+            max="5"
+            placeholder="Grado de satisfacción"
+            required
+          />
+          <button class="btn btn-success">Enviar opinión</button>
+        </form>
+
+        <h4 class="h5 mb-2">Opiniones recientes</h4>
+        <div id="opiniones-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL DE RECETA -->
+  <div
+    class="modal fade"
+    id="recipeModal"
+    tabindex="-1"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="recipeModalLabel">
+            Título de la receta
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted mb-2">
+            Elige cómo quieres que te expliquemos esta receta:
+          </p>
+
+          <div class="btn-group mb-3" role="group">
+            <button
+              type="button"
+              class="btn btn-outline-success btn-sm btn-detalle"
+              data-detalle="facil"
+            >
+              Fácil
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-success btn-sm btn-detalle active"
+              data-detalle="intermedio"
+            >
+              Intermedio
+            </button>
+            <button
+              type="button"
+              class="btn btn-outline-success btn-sm btn-detalle"
+              data-detalle="detallado"
+            >
+              Detallado
+            </button>
+          </div>
+
+          <div id="recipeText" class="recipe-modal-text"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS propio -->
+  <script>
+    // -------------------- Opiniones --------------------
+    const form = document.getElementById("opinion-form");
+    const txt = document.getElementById("opinion-text");
+    const grade = document.getElementById("opinion-grade");
+    const list = document.getElementById("opiniones-list");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const texto = txt.value.trim();
+      const grado = Number(grade.value);
+      if (!texto || !grado) return;
+
+      const item = document.createElement("div");
+      item.className = "opinion-item";
+      item.innerHTML = `
+        <strong>${"★".repeat(
+          Math.min(5, Math.max(1, grado))
+        )}</strong>
+        <span class="ms-2">${texto}</span>
+      `;
+      list.prepend(item);
+
+      txt.value = "";
+      grade.value = "";
+    });
+
+    // -------------------- Datos de recetas --------------------
+    const RECETAS = {
+      lasagna: {
+        titulo: "Lasaña de carne y queso",
+        dificultades: {
+          facil: {
+            ingredientes: ["Pasta", "Carne", "Salsa de tomate", "Queso"],
+            pasos: [
+              "Hierve la pasta hasta que esté al dente.",
+              "Mezcla la carne con salsa de tomate ya preparada.",
+              "Alterna capas de pasta, salsa y queso.",
+              "Hornea hasta que el queso esté derretido."
+            ]
+          },
+          intermedio: {
+            ingredientes: [
+              "Láminas de pasta para lasaña",
+              "Carne molida",
+              "Salsa de tomate condimentada",
+              "Queso rallado para gratinar"
+            ],
+            pasos: [
+              "Sofríe la carne con sal, pimienta y ajo.",
+              "Agrega la salsa de tomate y cocina unos minutos.",
+              "Arma capas de pasta, salsa de carne y queso.",
+              "Hornea 30–40 minutos hasta dorar."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "Láminas de pasta precocida",
+              "Carne molida de res o mixta",
+              "Cebolla, ajo y zanahoria picados",
+              "Tomate triturado",
+              "Queso mozzarella y parmesano",
+              "Aceite de oliva, sal, pimienta, especias italianas"
+            ],
+            pasos: [
+              "Sofríe cebolla, ajo y zanahoria hasta que ablanden.",
+              "Agrega la carne, dora y condimenta.",
+              "Añade tomate triturado y cocina 20 min.",
+              "Alterna capas de pasta, salsa y quesos.",
+              "Hornea 35–40 min a 180°C.",
+              "Deja reposar 10 min antes de cortar."
+            ]
+          }
+        }
+      },
+
+      panqueques: {
+        titulo: "Panqueques con miel",
+        dificultades: {
+          facil: {
+            ingredientes: [
+              "Harina preparada",
+              "Leche",
+              "Huevo",
+              "Miel",
+              "Fruta"
+            ],
+            pasos: [
+              "Mezcla harina, leche y huevo.",
+              "Cocina pequeños discos en una sartén.",
+              "Sirve con miel y fruta."
+            ]
+          },
+          intermedio: {
+            ingredientes: [
+              "Harina",
+              "Leche",
+              "Huevo",
+              "Azúcar",
+              "Polvo de hornear"
+            ],
+            pasos: [
+              "Mezcla ingredientes secos.",
+              "Añade leche y huevo hasta formar masa.",
+              "Cocina cada panqueque por ambos lados.",
+              "Sirve en torre con miel y fruta."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "1 taza de harina",
+              "1 cda azúcar",
+              "1 cdta polvo de hornear",
+              "1 pizca de sal",
+              "1 huevo",
+              "3/4 taza leche",
+              "Mantequilla",
+              "Miel y fruta"
+            ],
+            pasos: [
+              "Une los ingredientes secos.",
+              "Agrega huevo y leche hasta remover grumos.",
+              "Engrasa sartén con mantequilla.",
+              "Vierte 1/4 taza de mezcla por panqueque.",
+              "Voltea cuando haya burbujas.",
+              "Sirve con miel, fruta y crema."
+            ]
+          }
+        }
+      },
+
+      wrap: {
+        titulo: "Wrap de pollo",
+        dificultades: {
+          facil: {
+            ingredientes: ["Tortilla", "Pollo", "Lechuga", "Tomate", "Salsa"],
+            pasos: [
+              "Coloca los ingredientes en la tortilla.",
+              "Agrega salsa.",
+              "Enrolla y sirve."
+            ]
+          },
+          intermedio: {
+            ingredientes: [
+              "Tortilla grande",
+              "Pollo desmenuzado",
+              "Lechuga",
+              "Tomate",
+              "Salsa de yogur"
+            ],
+            pasos: [
+              "Cocina y desmenuza el pollo.",
+              "Arma el wrap con verduras y salsa.",
+              "Enrolla y dora en sartén."
+            ]
+          },
+          detallado: {
+            ingredientes: [
+              "Tortillas grandes",
+              "Pechuga de pollo",
+              "Lechuga mezclada",
+              "Tomate, pepino, cebolla",
+              "Yogur, limón, especias"
+            ],
+            pasos: [
+              "Marina y cocina el pollo; desmenúzalo.",
+              "Prepara salsa de yogur con limón y especias.",
+              "Corta las verduras finamente.",
+              "Calienta tortilla y unta salsa.",
+              "Agrega pollo y verduras.",
+              "Enrolla firme y dora para sellar."
+            ]
+          }
+        }
+      }
+    };
+
+    // -------------------- Modal de receta --------------------
+    const recipeModalEl = document.getElementById("recipeModal");
+    const recipeModalLabel = document.getElementById("recipeModalLabel");
+    const recipeTextEl = document.getElementById("recipeText");
+    const detalleButtons = document.querySelectorAll(".btn-detalle");
+    const verRecetaButtons = document.querySelectorAll(".btn-ver-receta");
+
+    const recipeModal = new bootstrap.Modal(recipeModalEl);
+
+    let recetaActual = null;
+    let detalleActual = "intermedio";
+
+    function actualizarTextoReceta() {
+      const data = recetaActual.dificultades[detalleActual];
+
+      const ingredientesHTML = data.ingredientes
+        .map((i) => `<li>${i}</li>`)
+        .join("");
+
+      const pasosHTML = data.pasos.map((p) => `<li>${p}</li>`).join("");
+
+      recipeTextEl.innerHTML = `
+        <h6 class="fw-semibold mb-2">Ingredientes</h6>
+        <ul class="mb-3">${ingredientesHTML}</ul>
+
+        <h6 class="fw-semibold mb-2">Pasos</h6>
+        <ol>${pasosHTML}</ol>
+      `;
+    }
+
+    verRecetaButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.recipeId;
+        recetaActual = RECETAS[id];
+        detalleActual = "intermedio";
+
+        recipeModalLabel.textContent = recetaActual.titulo;
+
+        detalleButtons.forEach((b) =>
+          b.classList.toggle("active", b.dataset.detalle === detalleActual)
+        );
+
+        actualizarTextoReceta();
+        recipeModal.show();
+      });
+    });
+
+    detalleButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        detalleActual = btn.dataset.detalle;
+
+        detalleButtons.forEach((b) =>
+          b.classList.toggle("active", b === btn)
+        );
+
+        actualizarTextoReceta();
+      });
+    });
+
+    // -------- CARRUSEL "LO MÁS NUEVO" --------
+    const carousel = document.getElementById("new-carousel");
+    const slides = carousel.querySelectorAll(".carousel-slide");
+    const prevBtn = carousel.querySelector(".carousel-arrow.prev");
+    const nextBtn = carousel.querySelector(".carousel-arrow.next");
+    const dots = document.querySelectorAll(".new-carousel-indicators .dot");
+
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      if (index < 0) index = slides.length - 1;
+      if (index >= slides.length) index = 0;
+      currentSlide = index;
+
+      slides.forEach((slide, i) => {
+        slide.classList.toggle("active", i === currentSlide);
+      });
+
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === currentSlide);
+      });
+    }
+
+    prevBtn.addEventListener("click", () => {
+      showSlide(currentSlide - 1);
+    });
+
+    nextBtn.addEventListener("click", () => {
+      showSlide(currentSlide + 1);
+    });
+
+    dots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        const index = Number(dot.dataset.index);
+        showSlide(index);
+      });
+    });
+
+    // (Opcional) Auto-rotar cada 5 segundos
+    // setInterval(() => {
+    //   showSlide(currentSlide + 1);
+    // }, 5000);
+  </script>
+</body>
+</html>
+
+
